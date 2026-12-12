@@ -1,6 +1,3 @@
--- e.eremeev / schema.sql — схема БД коворкинга
--- Запуск: psql -v ON_ERROR_STOP=1 -f db/schema.sql
-
 \encoding UTF8
 
 CREATE EXTENSION IF NOT EXISTS btree_gist WITH SCHEMA public;
