@@ -1,4 +1,3 @@
--- e.eremeev / seed.sql — тестовые данные
 \encoding UTF8
 
 INSERT INTO public.office (code, city, address, opened_date) VALUES
