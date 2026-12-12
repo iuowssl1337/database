@@ -1,9 +1,3 @@
---
--- PostgreSQL database dump: e.eremeev
--- Topic: Coworking and meeting room booking system
--- PostgreSQL 17, UTF-8, 3NF
---
-
 DROP DATABASE IF EXISTS "e.eremeev";
 CREATE DATABASE "e.eremeev" WITH TEMPLATE = template0 ENCODING = 'UTF8';
 
